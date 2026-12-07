@@ -44,7 +44,7 @@ def menu():
 
         try:
             longitud = int(input("\nIngrese la longitud de la contraseña (mínimo 8): "))
-
+#control de errores
             if longitud < 8:
                 print("Error: La contraseña debe tener al menos 8 caracteres.")
                 continue
@@ -89,7 +89,7 @@ def menu():
     print("================================")
 
 
-# Programa principal
+
 
 while True:
 
